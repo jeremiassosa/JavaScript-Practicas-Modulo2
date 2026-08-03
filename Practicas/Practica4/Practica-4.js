@@ -16,16 +16,21 @@ class Animal {
     return console.log(`${this.name} ${this.energy}`);
   }
 }
+
+
+
 class Dog extends Animal {
   constructor(name, energy) {
     super(name, energy);
   }
-
   play(length) {
-    super.play(length*2);
+    super.play(length);
     return console.log(`${this.name} ${this.energy}`);
   }
 }
+
+
+
 console.log(Object.getPrototypeOf(Dog.prototype) === Animal.prototype)
 
 
